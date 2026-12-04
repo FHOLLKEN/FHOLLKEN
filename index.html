@@ -1435,59 +1435,34 @@ galleryFilters.forEach(filter => {
 
 <script>
 jQuery(document).ready(function($) {
+    // ===== CONFIGURACIÓN DE LA LLUVIA NAVIDEÑA =====
+    // flakeCount = cantidad de iconos de este tipo.
+    // minSize / maxSize = tamaño mínimo y máximo en píxeles.
+    // maxSpeed = velocidad máxima de caída.
+
     // Campanas
-    $(document).snowfall({
-        image: "recursos de navidad/bells1.png",
-        minSize: 30,
-        maxSize: 60,
-        flakeCount: 8,
-        maxSpeed: 2
-    });
+    $(document).snowfall({ image: "recursos de navidad/bells1.png", minSize: 30, maxSize: 60, flakeCount: 12, maxSpeed: 2 });
 
-    // Santa Claus
-    $(document).snowfall({
-        image: "recursos de navidad/santa1.png",
-        minSize: 30,
-        maxSize: 60,
-        flakeCount: 8,
-        maxSpeed: 2
-    });
+    // Santa Claus 1
+    $(document).snowfall({ image: "recursos de navidad/santa1.png", minSize: 30, maxSize: 60, flakeCount: 12, maxSpeed: 2 });
 
-    // Copos de nieve
-    $(document).snowfall({
-        image: "recursos de navidad/snowflake1.png",
-        minSize: 30,
-        maxSize: 60,
-        flakeCount: 6,
-        maxSpeed: 2
-    });
+    // Copo de nieve 1
+    $(document).snowfall({ image: "recursos de navidad/snowflake1.png", minSize: 30, maxSize: 60, flakeCount: 10, maxSpeed: 2 });
 
-    // Copos de nieve
-    $(document).snowfall({
-        image: "recursos de navidad/snowflakes1.png",
-        minSize: 30,
-        maxSize: 60,
-        flakeCount: 6,
-        maxSpeed: 2
-    });
+    // Copos de nieve 2
+    $(document).snowfall({ image: "recursos de navidad/snowflakes1.png", minSize: 30, maxSize: 60, flakeCount: 10, maxSpeed: 2 });
 
     // Muñeco de nieve
-    $(document).snowfall({
-        image: "recursos de navidad/snowman1.png",
-        minSize: 30,
-        maxSize: 60,
-        flakeCount: 5,
-        maxSpeed: 2
-    });
+    $(document).snowfall({ image: "recursos de navidad/snowman1.png", minSize: 30, maxSize: 60, flakeCount: 8, maxSpeed: 2 });
 
     // Árbol de Navidad
-    $(document).snowfall({
-        image: "recursos de navidad/tree1.png",
-        minSize: 35,
-        maxSize: 65,
-        flakeCount: 5,
-        maxSpeed: 2
-    });
+    $(document).snowfall({ image: "recursos de navidad/tree1.png", minSize: 35, maxSize: 65, flakeCount: 8, maxSpeed: 2 });
+
+    // Santa Claus 2
+    $(document).snowfall({ image: "recursos de navidad/santa2.png", minSize: 30, maxSize: 60, flakeCount: 12, maxSpeed: 2 });
+
+    // Bastón de caramelo
+    $(document).snowfall({ image: "recursos de navidad/candy.png", minSize: 30, maxSize: 60, flakeCount: 12, maxSpeed: 2 });
 });
 </script>
 
